@@ -1,5 +1,7 @@
 # DropshippingLeads — Small Online Retailer Data for Dropshipping Platforms
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anbani-tech-dropshippingleads-mcp-b21ae8aa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-anbani-tech-dropshippingleads-mcp-b21ae8aa)
+
 [中文](README.md) · [Connection guide](docs/CONNECTION-GUIDE.md) · [Tool reference](docs/TOOL-REFERENCE.md) · [Free-data terms](docs/FREE-DATA-TERMS.md) · [License notice](docs/LICENSE-NOTICE.md)
 
 DropshippingLeads helps dropshipping platforms discover small, independent online retailers across the web and grow their merchant networks. We combine Google Search discovery with public-website crawling to find e-commerce merchants across Shopify, WooCommerce, other store-building platforms and custom-built websites, supporting merchant research, fit assessment and acquisition. The DropshippingLeads MCP is a free way to explore the service through MCP-compatible AI clients: query a configured public data snapshot by category and recorded sales-market labels, with store URLs and public sources for further checks.
