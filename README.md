@@ -1,5 +1,7 @@
 # DropshippingLeads｜海外小 B 商家数据，助力一件代发平台获客
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anbani-tech-dropshippingleads-mcp-b21ae8aa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-anbani-tech-dropshippingleads-mcp-b21ae8aa)
+
 [English](README.en.md) · [接入说明](docs/CONNECTION-GUIDE.md) · [工具参数](docs/TOOL-REFERENCE.md) · [免费数据使用条款](docs/FREE-DATA-TERMS.md) · [许可说明](docs/LICENSE-NOTICE.md)
 
 DropshippingLeads 为一件代发平台提供海外小 B 商家数据，帮助平台从全网发现独立在线零售商，拓展商家客户。我们结合 Google 搜索发现与公开网站采集，跨 Shopify、WooCommerce 等建站平台及自建网站持续发现商家，为商家研究、合作适配评估和客户开发提供数据支持。 DropshippingLeads MCP 是这项数据服务的免费体验入口：通过支持 Model Context Protocol（MCP）的 AI 客户端，按品类与已有销售市场标签查询已配置的公开数据快照，查看网站网址、类别、市场标签和公开来源。
